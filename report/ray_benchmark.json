@@ -1,0 +1,10 @@
+{
+  "framework": "ray",
+  "address": "auto",
+  "files": 4,
+  "final_rows": 11754030,
+  "stage1_ingest_clean_join_sec": 50.69,
+  "stage2_udf_sec": 4.24,
+  "stage3_export_sec": 3.1,
+  "total_sec": 58.79
+}

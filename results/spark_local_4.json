@@ -1,0 +1,11 @@
+{
+  "framework": "spark",
+  "master": "local[*]",
+  "no_broadcast": true,
+  "files": 4,
+  "final_rows": 11754030,
+  "stage1_ingest_clean_join_sec": 51.48,
+  "stage2_udf_sec": 26.52,
+  "stage3_export_sec": 18.7,
+  "total_sec": 107.28
+}

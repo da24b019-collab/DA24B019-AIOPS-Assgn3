@@ -1,0 +1,11 @@
+{
+  "framework": "spark",
+  "master": "spark://192.168.0.176:7077",
+  "no_broadcast": true,
+  "files": 4,
+  "final_rows": 11754030,
+  "stage1_ingest_clean_join_sec": 61.07,
+  "stage2_udf_sec": 101.4,
+  "stage3_export_sec": 34.06,
+  "total_sec": 211.75
+}
